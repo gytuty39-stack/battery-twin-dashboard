@@ -1,0 +1,13 @@
+,task,protocol,features,MAE,RMSE,R2
+0,SOH (%),pooled_5fold,cycle_only,2.25,3.13,0.482
+1,SOH (%),pooled_5fold,sensors_absolute,1.18,1.66,0.855
+2,SOH (%),pooled_5fold,sensors_relative,0.97,1.47,0.886
+4,SOH (%),leave_batch_out,cycle_only,2.65,3.62,0.31
+5,SOH (%),leave_batch_out,sensors_absolute,2.94,3.93,0.185
+6,SOH (%),leave_batch_out,sensors_relative,1.63,2.35,0.709
+8,RUL (cycles),pooled_5fold,cycle_only,243.77,325.29,0.178
+9,RUL (cycles),pooled_5fold,sensors_absolute,163.6,267.14,0.445
+10,RUL (cycles),pooled_5fold,sensors_relative,158.83,250.5,0.512
+12,RUL (cycles),leave_batch_out,cycle_only,299.36,385.18,-0.153
+13,RUL (cycles),leave_batch_out,sensors_absolute,288.94,390.79,-0.187
+14,RUL (cycles),leave_batch_out,sensors_relative,227.52,331.3,0.147

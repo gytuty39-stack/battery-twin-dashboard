@@ -1,0 +1,9 @@
+dataset,age_feature,interval,coverage_90,mean_width,MAE_cycles
+CALCE,False,Absolute,0.904,388.37,108.633
+CALCE,False,Normalized,0.916,589.954,108.633
+CALCE,True,Absolute,0.747,200.247,77.665
+CALCE,True,Normalized,0.928,503.065,77.665
+NASA,False,Absolute,0.863,54.473,16.193
+NASA,False,Normalized,0.761,64.609,16.193
+NASA,True,Absolute,0.78,56.673,17.515
+NASA,True,Normalized,0.734,79.738,17.515

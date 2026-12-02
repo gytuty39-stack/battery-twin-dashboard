@@ -1,0 +1,7 @@
+dataset,features,LSTM,RandomForest,XGBoost
+CALCE,All features,0.951,1.0,1.0
+CALCE,No capacity-proxy,0.898,0.992,0.988
+CALCE,Voltage+IR only,0.86,0.88,0.906
+NASA,All features,0.693,0.932,0.948
+NASA,No capacity-proxy,0.386,0.825,0.836
+NASA,Voltage+temp only,0.148,0.65,0.658

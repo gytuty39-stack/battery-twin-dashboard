@@ -1,0 +1,6 @@
+,dataset,model,MAE_cycles,RMSE_cycles,R2
+0,CALCE,GBR-quantile,83.25,88.172,0.786
+1,CALCE,RandomForest,77.672,82.911,0.811
+2,NASA,GBR-quantile,17.529,20.562,0.454
+3,NASA,RandomForest,17.379,20.408,0.442
+4,CALCE,Kalman twin v2 (mean of 4 cells),56.972,64.92,0.862

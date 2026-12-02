@@ -1,0 +1,19 @@
+dataset,features,model,RMSE,MAE,R2
+CALCE,All features,LSTM,0.0321,0.021,0.9508
+CALCE,All features,RandomForest,0.001,0.0005,1.0
+CALCE,All features,XGBoost,0.0019,0.0012,0.9999
+CALCE,No capacity-proxy,LSTM,0.0429,0.0235,0.898
+CALCE,No capacity-proxy,RandomForest,0.0154,0.0103,0.9919
+CALCE,No capacity-proxy,XGBoost,0.018,0.0116,0.9878
+CALCE,Voltage+IR only,LSTM,0.0543,0.0331,0.8599
+CALCE,Voltage+IR only,RandomForest,0.055,0.0349,0.8797
+CALCE,Voltage+IR only,XGBoost,0.0496,0.0324,0.9059
+NASA,All features,LSTM,0.0475,0.0436,0.693
+NASA,All features,RandomForest,0.0246,0.0218,0.932
+NASA,All features,XGBoost,0.021,0.0182,0.9479
+NASA,No capacity-proxy,LSTM,0.0734,0.0633,0.3865
+NASA,No capacity-proxy,RandomForest,0.04,0.035,0.8254
+NASA,No capacity-proxy,XGBoost,0.0388,0.0338,0.8356
+NASA,Voltage+temp only,LSTM,0.0866,0.0775,0.1479
+NASA,Voltage+temp only,RandomForest,0.056,0.0503,0.6504
+NASA,Voltage+temp only,XGBoost,0.0551,0.0486,0.6582

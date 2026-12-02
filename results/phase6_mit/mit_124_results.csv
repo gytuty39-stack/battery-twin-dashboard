@@ -1,0 +1,9 @@
+task,protocol,features,n_cells,MAE,RMSE,R2
+SOH (%),pooled_5fold,cycle_only,124,2.25,3.132,0.4824
+SOH (%),leave_batch_out,cycle_only,124,2.652,3.618,0.3096
+SOH (%),pooled_5fold,full,124,1.175,1.659,0.8548
+SOH (%),leave_batch_out,full,124,2.937,3.93,0.1854
+RUL (cycles),pooled_5fold,cycle_only,124,243.768,325.286,0.1777
+RUL (cycles),leave_batch_out,cycle_only,124,299.361,385.182,-0.153
+RUL (cycles),pooled_5fold,full,124,163.595,267.141,0.4454
+RUL (cycles),leave_batch_out,full,124,288.936,390.79,-0.1869

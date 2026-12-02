@@ -1,0 +1,5 @@
+task,features,n_cells,MAE,RMSE,R2
+SOH,cycle_only,46,1.9,2.926,0.4921
+SOH,full,46,0.989,1.52,0.8629
+RUL,cycle_only,36,114.858,137.0,0.698
+RUL,full,36,86.042,114.369,0.7896
